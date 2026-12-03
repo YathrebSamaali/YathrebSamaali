@@ -103,47 +103,6 @@ My work sits at the intersection of modern web engineering and applied Artificia
   <img src="./assets/divider.svg" alt="" width="100%" />
 </p>
 
-## Featured Projects
-
-#### Flagship Project
-
-<p align="center">
-  <a href="https://yathrebsamaali.vercel.app/">
-    <img src="./assets/projects/mawjoude.svg" width="100%" alt="Mawjoude — Intelligent Multi-Vendor Marketplace with hybrid recommendations and semantic vector search, Master's Graduation Project at Zeus Labs" />
-  </a>
-</p>
-
-#### Selected Public Repositories
-
-<p align="center">
-  <a href="https://github.com/YathrebSamaali/multi-document-chatbot">
-    <img src="./assets/projects/chatbot.svg" width="388" alt="Multi-Document Chatbot — Conversational RAG Assistant built with Python, LangChain, FAISS, and Streamlit" />
-  </a>
-  <a href="https://github.com/YathrebSamaali/fish_detection">
-    <img src="./assets/projects/fish-detection.svg" width="388" alt="Fish Species Detection — Aquaculture computer vision pipeline using PyTorch, YOLOv5, Mask R-CNN, and OpenCV" />
-  </a>
-  <br />
-  <a href="https://github.com/YathrebSamaali/PRM-25">
-    <img src="./assets/projects/prm25.svg" width="388" alt="PRM-25 — Full-stack property management platform built with Angular, TypeScript, Spring Boot, and MySQL" />
-  </a>
-  <a href="https://github.com/YathrebSamaali/devops-project">
-    <img src="./assets/projects/stationski.svg" width="388" alt="StationSKI DevOps Pipeline — Automated CI/CD, Docker, Kubernetes, Jenkins, Terraform, and Grafana observability" />
-  </a>
-  <br />
-  <a href="https://github.com/YathrebSamaali/SuiviEcrans">
-    <img src="./assets/projects/suiviecrans.svg" width="388" alt="SuiviEcrans — Industrial traceability web application built at CIPI ACTIA with PHP, JavaScript, Bootstrap, and PostgreSQL" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/YathrebSamaali?tab=repositories">Browse all public repositories &rarr;</a>
-</p>
-
-<br />
-
-<p align="center">
-  <img src="./assets/divider.svg" alt="" width="100%" />
-</p>
 
 ## Connect
 
