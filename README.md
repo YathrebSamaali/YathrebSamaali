@@ -17,7 +17,7 @@
 
 ## About Me
 
-I am a **Full-Stack & AI Developer** based in Tunisia, holding a **Professional Master's Degree in Intelligent Web Applications** from the Higher Institute of Computer Science of Kef (ISI Kef).
+I am a **Full-Stack & AI Developer** based in Tunisia, holding a **Professional Master's Degree in Intelligent Web Applications** from the Higher Institute of Computer Science of Kef.
 
 My work sits at the intersection of modern web engineering and applied Artificial Intelligence. I build end-to-end applications—from responsive interfaces and modular REST APIs to intelligent features powered by Machine Learning, NLP, semantic search, and recommendation systems—with a focus on clean architecture, maintainability, and solving real problems.
 
