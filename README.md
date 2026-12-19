@@ -18,10 +18,6 @@ Feel free to explore my work, connect with me professionally, or get in touch to
   <a href="https://www.linkedin.com/in/yathreb-samaali">
     <img src="./assets/connect/linkedin.svg" width="388" alt="LinkedIn — Let's connect professionally" />
   </a>
-  <a href="https://github.com/YathrebSamaali">
-    <img src="./assets/connect/github.svg" width="388" alt="GitHub — Explore my projects and code" />
-  </a>
-  <br />
   <a href="mailto:yathrebsamaali25@gmail.com">
     <img src="./assets/connect/email.svg" width="388" alt="Email — Let's discuss opportunities" />
   </a>
